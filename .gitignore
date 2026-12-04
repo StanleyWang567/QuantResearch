@@ -1,0 +1,57 @@
+# ===== Python 编译产物 =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# ===== 虚拟环境 =====
+.venv/
+venv/
+env/
+
+# ===== 测试 / 工具缓存 =====
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# ===== 运行生成物（可由代码重新生成，勿上传） =====
+# 结果缓存：按指纹存放的 Excel，单个可达 200MB+
+cache/
+# 回测输出（交付物，体积很大）
+output/
+output_smoke/
+# 运行日志
+*.log
+
+# ===== 下载的市场数据（用 scripts/ 下的脚本重新下载即可） =====
+data/raw/
+data/industry/
+data/benchmark/
+data/processed/
+data/download_logs/
+
+# ===== 本地配置与密钥 =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ===== Excel / 办公临时文件 =====
+~$*
+*.tmp
+
+# ===== 编辑器 / 系统文件 =====
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
